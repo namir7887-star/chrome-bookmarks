@@ -15,7 +15,7 @@
 <body>
 
 <h1>Privacy Policy — Bookmarks Doctor Ultimate</h1>
-<div class="updated">Last updated: 2026-05-08</div>
+<div class="updated">Last updated: 2026-05-19</div>
 
 
 <p>Bookmarks Doctor Ultimate is a Chrome extension that helps you search, organize, validate, and prune your browser bookmarks. This page explains exactly what data the extension touches, what it does with it, and what it does <strong>not</strong> do.</p>
@@ -27,6 +27,7 @@
 <p>To do its job, the extension reads the following from your browser, on your device only:</p>
 <ul>
   <li>Your bookmarks — titles, URLs, dates added, and folder structure (via the <code>bookmarks</code> permission).</li>
+  <li>Visit counts for your bookmarked URLs only (via the <code>history</code> permission) — used to power the "Popular" sort in the popup.</li>
 </ul>
 <p>This information is used in-memory to render, search, sort, and group your bookmarks; it never leaves your device.</p>
 
@@ -48,6 +49,7 @@
   <li><strong>storage</strong> — save your settings.</li>
   <li><strong>tabs</strong> — open a bookmark in a new tab when you click it, and open the manage page from the popup or the icon's right-click menu.</li>
   <li><strong>favicon</strong> — render the favicon next to each bookmark.</li>
+  <li><strong>history</strong> — read visit counts (<code>chrome.history.getVisits</code>) for bookmarked URLs only, so the popup can offer a "Popular" sort. The extension does not read, store, or transmit your general browsing history.</li>
   <li><strong>contextMenus</strong> — add two right-click items to the toolbar icon ("Open bookmark manager" and "Settings") so you can reach those pages without opening the popup first.</li>
   <li><strong>host_permissions: &lt;all_urls&gt;</strong> — required so that the URL validator can fetch each bookmark's URL to check whether it still works. The extension does <strong>not</strong> inject scripts into pages.</li>
 </ul>
